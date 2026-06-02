@@ -1,0 +1,27 @@
+{
+  "HomePage": {
+    "title": "Home Page",
+    "welcome": "Welcome to Pick Tech"
+  },
+  "Navigation": {
+    "home": "Home",
+    "projects": "Projects",
+    "reviews": "Reviews",
+    "contact": "Contact",
+    "dashboard": "Dashboard",
+    "services": "Services",
+    "submit": "Submit Review",
+    "signin": "Sign In",
+    "signout": "Sign Out"
+  },
+  "Common": {
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "approve": "Approve",
+    "reject": "Reject",
+    "delete": "Delete",
+    "edit": "Edit"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "HomePage": {
+    "title": "الصفحة الرئيسية",
+    "welcome": "أهلاً بك في بيك تك"
+  },
+  "Navigation": {
+    "home": "الرئيسية",
+    "projects": "المشاريع",
+    "reviews": "الآراء",
+    "contact": "تواصل معنا",
+    "dashboard": "لوحة التحكم",
+    "services": "خدماتنا",
+    "submit": "أضف تقييمك",
+    "signin": "تسجيل الدخول",
+    "signout": "تسجيل الخروج"
+  },
+  "Common": {
+    "submit": "إرسال",
+    "cancel": "إلغاء",
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ ما",
+    "approve": "قبول",
+    "reject": "رفض",
+    "delete": "حذف",
+    "edit": "تعديل"
+  }
+}
